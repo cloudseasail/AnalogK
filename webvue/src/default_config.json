@@ -1,0 +1,22 @@
+{
+    "market": "futures_cn",
+    "featuring":{
+        "window_size":30,
+        "feature_set": "zigzag",
+        "features":[
+        ],
+        "weights": [
+        ],
+        "compress": false
+    },
+    "searching":{
+        "topN": 100,
+        "metric": "l2",
+        "search_size": 30,
+        "cross_symbol": true,
+        "cross_unit": false,
+        "corr_limit": 0.2,
+        "wlr_limit": 1.2
+
+    }
+}

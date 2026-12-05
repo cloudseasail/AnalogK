@@ -1,0 +1,32 @@
+{
+    "market": "futures_cn",
+    "featuring":{
+        "window_size":30,
+        "features":[
+            "close",
+            "open",
+            "high",
+            "low",
+            "volume",
+            "MA20"
+        ],
+        "weights": [
+            110,
+            100,
+            100,
+            100,
+            40,
+            60
+        ],
+        "compress": false
+    },
+    "searching":{
+        "topN": 100,
+        "metric": "l2",
+        "search_size": 30,
+        "cross_symbol": true,
+        "corr_limit": 0.2,
+        "wlr_limit": 1.2
+
+    }
+}

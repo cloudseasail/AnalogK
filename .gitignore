@@ -1,0 +1,61 @@
+# Project specific
+playground/
+temp/
+.vntrader/
+.cline/
+
+data/*
+!data/__init__.py
+!data/storage/contract/*
+
+__pycache__/
+*.py[codz]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.pytest_cache/
+.coverage
+*.cover
+.hypothesis/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Virtual environments
+.env
+.venv
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# npm / JavaScript
+node_modules/
+dist/
+build/
+*.log
+npm-debug.log*
+yarn-error.log*
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build / dist
+*.egg-info/

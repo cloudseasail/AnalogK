@@ -1,0 +1,8 @@
+polars
+tenacity
+lancedb
+flask
+flask_cors
+# 通达信行情（easy-tdx-plus 发行版；未配置私有索引时 pip install /path/to/easy-tdx-plus 等价安装）
+easy-tdx-plus
+pandas
